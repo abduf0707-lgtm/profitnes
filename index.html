@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pro Fitness Gym</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+body{
+background:#0a0f1c;
+color:white;
+}
+
+/* Header */
+header{
+background:#020617;
+padding:15px 40px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+position:sticky;
+top:0;
+}
+
+header h1{
+color:#22c55e;
+}
+
+nav a{
+color:white;
+margin-left:20px;
+text-decoration:none;
+font-weight:bold;
+}
+
+/* Hero */
+.hero{
+height:90vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+background:linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.9)),
+url('https://images.unsplash.com/photo-1599058917765-a780eda07a3e?q=80&w=1600');
+background-size:cover;
+}
+
+.hero h2{
+font-size:50px;
+}
+
+.hero p{
+margin:15px 0;
+font-size:20px;
+}
+
+.btn{
+background:#22c55e;
+padding:15px 30px;
+border:none;
+color:white;
+font-size:18px;
+border-radius:5px;
+cursor:pointer;
+}
+
+/* Section */
+.section{
+padding:60px 20px;
+text-align:center;
+}
+
+.cards{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:20px;
+}
+
+.card{
+background:#020617;
+padding:25px;
+border-radius:10px;
+width:250px;
+}
+
+.price{
+font-size:30px;
+color:#22c55e;
+margin:10px 0;
+}
+
+/* Trainer */
+.trainer img{
+width:100%;
+border-radius:10px;
+}
+
+/* Contact */
+.contact input, .contact textarea{
+width:300px;
+padding:10px;
+margin:10px;
+border:none;
+border-radius:5px;
+}
+
+/* WhatsApp button */
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#22c55e;
+padding:15px;
+border-radius:50%;
+font-size:20px;
+text-decoration:none;
+color:white;
+}
+
+/* Footer */
+footer{
+background:#020617;
+padding:20px;
+text-align:center;
+margin-top:40px;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+<h1>PRO FITNESS</h1>
+<nav>
+<a href="#">Home</a>
+<a href="#">Services</a>
+<a href="#">Pricing</a>
+<a href="#">Contact</a>
+</nav>
+</header>
+
+<section class="hero">
+<div>
+<h2>Transform Your Body Today</h2>
+<p>Professional Gym with Modern Equipment</p>
+<button class="btn">Join Now</button>
+</div>
+</section>
+
+<section class="section">
+<h2>Our Services</h2>
+<div class="cards">
+
+<div class="card">
+<h3>Weight Training</h3>
+<p>Build strength and muscle fast</p>
+</div>
+
+<div class="card">
+<h3>Cardio Training</h3>
+<p>Improve endurance and fitness</p>
+</div>
+
+<div class="card">
+<h3>Personal Trainer</h3>
+<p>1-on-1 professional coaching</p>
+</div>
+
+</div>
+</section>
+
+<section class="section">
+<h2>Pricing</h2>
+<div class="cards">
+
+<div class="card">
+<h3>Basic</h3>
+<div class="price">$20</div>
+<p>Per Month</p>
+</div>
+
+<div class="card">
+<h3>Standard</h3>
+<div class="price">$40</div>
+<p>Per Month</p>
+</div>
+
+<div class="card">
+<h3>Premium</h3>
+<div class="price">$60</div>
+<p>Per Month</p>
+</div>
+
+</div>
+</section>
+
+<section class="section contact">
+<h2>Contact Us</h2>
+<input type="text" placeholder="Name"><br>
+<input type="email" placeholder="Email"><br>
+<textarea placeholder="Message"></textarea><br>
+<button class="btn">Send</button>
+</section>
+
+<a href="#" class="whatsapp">WA</a>
+
+<footer>
+<p>© 2026 Pro Fitness Gym</p>
+</footer>
+
+</body>
+</html>
